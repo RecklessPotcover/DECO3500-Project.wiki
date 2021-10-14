@@ -10,8 +10,8 @@
 [Literature Research](Literature-Research)
 - [Part 1: Domain Research](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Domain-Research)
 - [Part 2: Volunteer Motivation Survey](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Volunteer-Motivation-Survey)
-- [Part 3: Survey on the willingness of the elderly](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Part-3: Survey-on-the-willingness-of-the-elderly)
-- [Part 4: Existing solutions](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Part-4: Existing-solutions)
+- [Part 3: Survey on the willingness of the elderly](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Part-3:-Survey-on-the-willingness-of-the-elderly)
+- [Part 4: Existing solutions](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Part-4:-Existing-solutions)
 - [Addition reference](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Addition-reference)
 
 [Interview and Interview Analysis](Interview-and-Interview-Analysis)
