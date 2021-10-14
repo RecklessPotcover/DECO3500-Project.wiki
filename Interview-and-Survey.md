@@ -1,4 +1,4 @@
-# Interview and Results
+# Interview and Results for potential volunteers
 ## Interview 1 (for potential volunteers)
 
 ### Q1. Have you been following the news related to elderly assistance?
@@ -159,11 +159,18 @@ A: Because I'm passionate about doing this kind of thing, joining the organizati
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: I'll accept if it's a compliment, I'll accept if it's money or valuables. Because the essence of what we do is to make the elderly feel the warmth of society, not to profit from it.
 
+## Analysis and Conclusion
+- This interview was set to getting feedback from potential volunteers to gain some key opinions for the further setting of the prototype. 
 
+- According to the results and the analysis, most participants don't follow the news topic of aged care, but they are still happy to volunteer to help older people. Calling attention to aged assistance is urgent. However, since helping more senior people in an emergency is a complicated and possibly risky job as older people are sometimes more vulnerable, enough training should be offered prior to the volunteering job. When asked what skills should be taught and trained to those future volunteers, observation, calm, and basic medical knowledge are necessary because the first aid volunteer often has to deal with unexpected situations alone. Participants believe they will learn to rescue people, build up personal reputations, practice altruism, and make new friends by joining the volunteer group. None of the participants will receive monetary rewards for volunteering to help older people since they volunteer for public services instead of making money. However, non-monetary prizes and public donations would be welcomed.
+
+
+# Interview and Results for elderly
 ## Interview 1 (for elderly)
 ### Q1. Which of the following things do your parents usually do? Do they have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
+
 A: c, d, g. In addition, they like to chat with their friends.
  
 ### Q2. Do your parents usually use electronic devices?
@@ -193,6 +200,7 @@ A: I am willing to do so if these people are well behaved.
 
 ### Q10. When your parents are in a crisis situation and the following people will take the same time to arrive to help your parents, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: A. Because I trust my relatives more in the options here. I think they would know my parents better and would be more efficient in administering help.
 
 ### Q11. Suppose your parents are in a critical situation, friends and relatives can not reach in time to help them, will you choose to seek the help of nearby strangers or neighbours? Why?
@@ -202,6 +210,7 @@ A: I think I will because, in an emergency situation, time is of the essence. It
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
+
 A: a, f, g.
  
 ### Q2. Do you usually use electronic devices?
@@ -230,6 +239,7 @@ A: Yes, when others live in my parents' house, I am more worried about their saf
  
 ### Q10. When you are in a crisis situation and the following people will take the same time to arrive to help you, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: B. Because I have a good relationship with my neighbours, I feel more comfortable asking them for help when I'm in danger.
 
 ### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
@@ -241,6 +251,7 @@ A: I will seek the help of my neighbours for the simple reason that we all know 
 ### Q1. Which of the following things do your parents usually do? Do they have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
+
 A: h. In addition, they sometimes play electronic chess with others online.
  
 ### Q2. Do your parents usually use electronic devices?
@@ -265,10 +276,11 @@ A: I think it is the best choice to arrange for a person to take care of the eld
 A: If the elderly have difficulty taking care of themselves, I would set up monitoring, but if the elderly do not like to be watched, I will set up an alarm device to avoid accidents.
  
 ### Q9. Would you mind if a stranger came to your parent’s home to help them when they had a problem?
-A: Never mind. It depends on the preferences and choices of the elderly, their health and safety comes first.
+A: Never mind. It depends on the preferences and choices of the elderly, their health and safety come first.
 
 ### Q10. When you are in a crisis situation and the following people will take the same time to arrive to help you, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: A. Because I think when people are in danger, they will always put their hope in the people they trust the most.
 
 ### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
@@ -278,6 +290,7 @@ A: I would choose a neighbour because it is difficult for me to distinguish the 
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
+
 A: a, c.
  
 ### Q2. Do you usually use electronic devices?
@@ -306,6 +319,7 @@ A: I would mind if it is a stranger for no one can ensure that the stranger's be
 
 ### Q10. When you are in a crisis situation and the following people will take the same time to arrive to help you, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: I would pick B, the neighbour. Because my neighbours are people who I know, and more importantly, I can find them at any time if I want.
 
 ### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
@@ -316,6 +330,7 @@ A: Yes, I would accept help from nearby people since I would realise that this i
 ### Q1. Which of the following things do your parents usually do? Do they have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
+
 A: a, e. My father also likes to play golf in his spare time.
  
 ### Q2. Do your parents usually use electronic devices?
@@ -344,9 +359,10 @@ A: Never mind, if they can provide help to my parents, why not? But only if they
 
 ### Q10. When you are in a crisis situation and the following people will take the same time to arrive to help you, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: I will seek help from my friends, and the reason is quite simple, I know them very much so I trust them.
 
-### Q11. Suppose you are in a critical situation, friends and relatives can not reach in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
+### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
 A: Yes, I will. There is no big reason needed to explain that, as you have mentioned that my friends and relatives are not able to arrive very soon, so I have to seek help from nearby people.
 
 
@@ -355,6 +371,7 @@ A: Yes, I will. There is no big reason needed to explain that, as you have menti
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
+
 A: c, d, f. Do you know about the sister tea party? I often invite my bestie to my home to drink tea, eat snacks, and chat!
  
 ### Q2. Do you usually use electronic devices?
@@ -383,6 +400,7 @@ A: I think it depends on the problem they meet. If it's a general problem, I thi
 
 ### Q10. When you are in a crisis situation and the following people will take the same time to arrive to help you, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: I will probably choose to seek help from my relatives. They’re pretty handy for me because they live not too far away and I often talk to them on the phone.
 
 ### Q11. Suppose you are in a critical situation, friends and relatives can not reach in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
@@ -393,7 +411,8 @@ A: I hope I will. It really depends on how critical the situation would be. If m
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
-A: d, g. Other than that, I like to read books, especially books that are about food. It's really a pleasure to investigate food.
+
+A: d, g. Other than that, I like to read books, especially books that are about food. It's really a pleasure to investigate the food.
  
 ### Q2. Do you usually use electronic devices?
 A: Yes, I often use my iPad to read e-books, it is really convenient.
@@ -418,15 +437,19 @@ A: There is no better than calling the emergency number in time, but the speed o
 A: I don't think it's necessary to monitor, because monitoring can't guarantee that they are always concerned about their physical condition, so I'd like to give them some personal space.
  
 ### Q9. Would you mind if a stranger came to your parent’s home to help them when they had a problem?
-A: Never mind, if one day they really meet with an accident, I hope someone can give them a hand in time, because lives and health are priceless.
+A: Never mind, if one day they really meet with an accident, I hope someone can give them a hand in time because lives and health are priceless.
 
 ### Q10. When you are in a crisis situation and the following people will take the same time to arrive to help you, who would you seek help from first? Why?
 A. Relatives        B. Neighbor        C. Friend         D. Strangers
+
 A: I don’t really mind, but I would pick relatives if I have to choose one.
 
-### Q11. Suppose you are in a critical situation, friends and relatives can not reach in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
+### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
 A: Yes, definitely I would receive help from nearby people. I always help others because I know I will need help someday.
 
+## Analysis and Conclusion
+- According to the entire interview program, a lot of opinions and ideas have been found and collected. Older people tend to live without too many interactions with people. Only a few seniors know how to use electronic devices, not to mention their habits, as they may not be interested in doing so.
 
+- Only a few elderly people have realised the convenience of using electronic devices and having a family member who would be willing to teach them how to use them is better. If an older person is going to live alone, cooking and exercising skills should be acquired. Commonly, they may have to deal with loneliness. Most people are not interested in aged care news so there should be more promotions and explanations. Installing alarming systems for elderly people in case of an accident is a helpful solution but building up more emergency response teams is always important. Using facilities to monitor older people is quite controversial. Many participants agree to install it only when the disturbing can be minimised, while people holding contrasting opinions think a monitor can lead to privacy leaking concerns. Relatives are the most popular choice when asked who will be called first when something goes wrong, then friends and neighbours. A strange helper will be accepted only in an emergency situation with no relative or friend who can arrive in time.
 
 # Survey
