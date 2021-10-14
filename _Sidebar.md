@@ -16,9 +16,9 @@
 
 [Interview and Interview Analysis](Interview-and-Interview-Analysis)
 - [Interview and Results for potential volunteers](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Interview-and-Interview-Analysis#Interview-and-Results-for-potential-volunteers)
-- [Analysis and Conclusion (for potential volunteers)](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Interview-and-Interview-Analysis#Analysis-and-Conclusion-(for-potential-volunteers))
+- [Analysis and Conclusion (for potential volunteers)](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Interview-and-Interview-Analysis#Analysis-and-Conclusion-for-potential-volunteers)
 - [Interview and Results for elderly](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Interview-and-Interview-Analysis#Interview-and-Results-for-elderly)
-- [Analysis and Conclusion (for elderly)](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Interview-and-Interview-Analysis#Analysis-and-Conclusion-(for-elderly))
+- [Analysis and Conclusion (for elderly)](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Interview-and-Interview-Analysis#Analysis-and-Conclusion-for-elderly)
 
 [Survey and Survey Analysis](Survey-and-Survey-Analysis)
 - [Survey for potential volunteers](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Survey-and-Survey-Analysis#Survey-for-potential-volunteers)
