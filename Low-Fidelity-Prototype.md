@@ -3,7 +3,32 @@
 ![Thumbnail](https://i.ibb.co/kyLVRxN/Miro-Low-fid.jpg)
 
 # Low Fidelity Prototype Evaluation
-## [Heuristic Evaluation Questions and Template](https://docs.google.com/document/d/11kaT3kBb5_dQ9mLQWb7oOHnSM8OthxcN/edit)
+### [Heuristic Evaluation Questions and Template](https://docs.google.com/document/d/11kaT3kBb5_dQ9mLQWb7oOHnSM8OthxcN/edit)
+
+### [Questions, answers and analysis on the Miro board](https://miro.com/app/board/o9J_luHDMm0=/)
+![Questions_Answers_Analysis](https://i.ibb.co/c3CB9HP/Miro-Low-fid-analysis.jpg)
+
+### Questions
+![Q1](https://i.ibb.co/DDjcThn/Q1.png)
+
+![Q2](https://i.ibb.co/cDHMLdV/Q2.png)
+
+![Q3](https://i.ibb.co/M9s6TrJ/Q3.png)
+
+![Q4](https://i.ibb.co/hXwLqCf/Q4.png)
+
+![Q5](https://i.ibb.co/BLQT6LP/Q5.png)
+
+![Q6](https://i.ibb.co/nB3KR5V/Q6.png)
+
+![Q7](https://i.ibb.co/jMXtrBJ/Q7.png)
+
+![Q8](https://i.ibb.co/6mP0YyR/Q8.png)
+
+![Q9](https://i.ibb.co/1sTmgDg/Q9.png)
+
+![Q10](https://i.ibb.co/YdDtJqD/Q10.png)
+
 
 ## Participants 1
 ### [To see full questions and answers](https://docs.google.com/document/d/17csvR-MeB_3rxjH-TWcYNvQCNGXo-JMp/edit)
