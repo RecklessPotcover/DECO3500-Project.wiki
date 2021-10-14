@@ -3,7 +3,7 @@
 
 [Prototype Form & Technology Stack](Prototype-Form-&-Technology-Stack)
 
-- [Research conclude](https://github.com/UQdeco2800/2021-ext-studio-2/wiki/Main-Character#appearance)
+- [Research conclude](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Prototype-Form-&-Technology-Stack)
 
 [Conceptual Design](Conceptual-Design)
 
