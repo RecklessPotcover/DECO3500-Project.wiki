@@ -6,4 +6,3 @@
 ![Mid_fid_1](https://i.ibb.co/s9Kth3c/Mid-fid-2.jpg)
 
 # Medium Fidelity Prototype Evaluation
-
