@@ -5,8 +5,6 @@
 # Low Fidelity Prototype Evaluation
 ### [Heuristic Evaluation Questions and Template](https://docs.google.com/document/d/11kaT3kBb5_dQ9mLQWb7oOHnSM8OthxcN/edit)
 
-### [Questions, answers and analysis on the Miro board](https://miro.com/app/board/o9J_luHDMm0=/)
-![Questions_Answers_Analysis](https://i.ibb.co/c3CB9HP/Miro-Low-fid-analysis.jpg)
 
 ### Questions
 ![Q1](https://i.ibb.co/DDjcThn/Q1.png)
@@ -49,6 +47,9 @@
 ### [To see full questions and answers](https://docs.google.com/document/d/1JI6FJKuhwBF2nJtGNg79Na-QMSdu-Nut/edit?rtpof=true)
 
 # Analysis 
+## [Questions, answers and analysis on the Miro board](https://miro.com/app/board/o9J_luHDMm0=/)
+![Questions_Answers_Analysis](https://i.ibb.co/c3CB9HP/Miro-Low-fid-analysis.jpg)
+
 ## Part 1
 ![P1-1](https://i.ibb.co/JprMSRs/Miro-Low-fid-analysis-1.jpg)
 
@@ -70,6 +71,59 @@
 
 ![P3-3](https://i.ibb.co/Fq8Rpr6/Miro-Low-fid-analysis-p3-3.jpg)
 
+## Part 4
+![P4-1](https://i.ibb.co/vPHyvmX/Miro-Low-fid-analysis-p4-1.jpg)
+
+![P4-2](https://i.ibb.co/xs3xTZF/Miro-Low-fid-analysis-p4-2.jpg)
+
+![P4-3](https://i.ibb.co/4fk7xkB/Miro-Low-fid-analysis-p4-3.jpg)
+
+## Part 5
+![P5-1](https://i.ibb.co/D487FMG/Miro-Low-fid-analysis-p5-1.jpg)
+
+![P5-2](https://i.ibb.co/n1pbX4p/Miro-Low-fid-analysis-p5-2.jpg)
+
+![P5-3](https://i.ibb.co/k5RbP6n/Miro-Low-fid-analysis-p5-3.jpg)
+
+## Part 6
+![P6-1](https://i.ibb.co/ZT4kgZm/Miro-Low-fid-analysis-p6-1.jpg)
+
+![P6-2](https://i.ibb.co/Fm5w3zZ/Miro-Low-fid-analysis-p6-2.jpg)
+
+![P6-3](https://i.ibb.co/VLcsqjd/Miro-Low-fid-analysis-p6-3.jpg)
+
+## Part 7
+![P7-1](https://i.ibb.co/Pzvk8dd/Miro-Low-fid-analysis-p7-1.jpg)
+
+![P7-2](https://i.ibb.co/2P0p7XF/Miro-Low-fid-analysis-p7-2.jpg)
+
+![P7-3](https://i.ibb.co/mDMKsh9/Miro-Low-fid-analysis-p7-3.jpg)
+
+## Part 8
+![P8-1](https://i.ibb.co/ZNhd5Y7/Miro-Low-fid-analysis-p8-1.jpg)
+
+![P8-2](https://i.ibb.co/h9grdgg/Miro-Low-fid-analysis-p8-2.jpg)
+
+![P8-3](https://i.ibb.co/Jdsfzkw/Miro-Low-fid-analysis-p8-3.jpg)
+
+## Part 9
+![P9-1](https://i.ibb.co/Jt6sLrQ/Miro-Low-fid-analysis-p9-1.jpg)
+
+![P9-2](https://i.ibb.co/S3kHmZP/Miro-Low-fid-analysis-p9-2.jpg)
+
+![P9-3](https://i.ibb.co/NC36zgD/Miro-Low-fid-analysis-p9-3.jpg)
+
+## Part 10
+![P10-1](https://i.ibb.co/DW6szV5/Miro-Low-fid-analysis-p10-1.jpg)
+
+![P10-2](https://i.ibb.co/Mk9cFPK/Miro-Low-fid-analysis-p10-2.jpg)
+
+![P10-3](https://i.ibb.co/2MFxps1/Miro-Low-fid-analysis-p10-3.jpg)
+
+## Additional advice
+![AD-1](https://i.ibb.co/bzhbtDL/Miro-Low-fid-analysis-ad-1.jpg)
+
+![AD-2](https://i.ibb.co/BsSYVWJ/Miro-Low-fid-analysis-ad-2.jpg)
 
 # Problems that found from the evaluation
 - No constraints when users register their username and password.
