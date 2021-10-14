@@ -48,6 +48,29 @@
 ## Participants 6
 ### [To see full questions and answers](https://docs.google.com/document/d/1JI6FJKuhwBF2nJtGNg79Na-QMSdu-Nut/edit?rtpof=true)
 
+# Analysis 
+## Part 1
+![P1-1](https://i.ibb.co/JprMSRs/Miro-Low-fid-analysis-1.jpg)
+
+![P1-2](https://i.ibb.co/BVR84F5/Miro-Low-fid-analysis-2.jpg)
+
+![P1-3](https://i.ibb.co/1ngQBMB/Miro-Low-fid-analysis-3.jpg)
+
+## Part 2
+![P2-1](https://i.ibb.co/09Td6XM/Miro-Low-fid-analysis-p2.jpg)
+
+![P2-2](https://i.ibb.co/F7jkjVx/Miro-Low-fid-analysis-p2-2.jpg)
+
+![P2-3](https://i.ibb.co/XCK0tFd/Miro-Low-fid-analysis-p2-3.jpg)
+
+## Part 3
+![P3-1](https://i.ibb.co/5Wps9vG/Miro-Low-fid-analysis-p3-1.jpg)
+
+![P3-2](https://i.ibb.co/j5PggJs/Miro-Low-fid-analysis-p3-2.jpg)
+
+![P3-3](https://i.ibb.co/Fq8Rpr6/Miro-Low-fid-analysis-p3-3.jpg)
+
+
 # Problems that found from the evaluation
 - No constraints when users register their username and password.
 
