@@ -3,12 +3,12 @@
 
 [Prototype Form & Technology Stack](Prototype-Form-&-Technology-Stack)
 
-- [Research conclude](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Prototype-Form-&-Technology-Stack)
+- [Research conclude](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Prototype-Form-&-Technology-Stack#Research-conclude)
 
 [Conceptual Design](Conceptual-Design)
 
 [Literature Research](Literature-Research)
-- [Part 1: Domain Research](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research)
+- [Part 1: Domain Research](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research#Part-1:-Domain-Research)
 - [Part 2: Volunteer Motivation Survey](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research)
 - [Part 3: Survey on the willingness of the elderly](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research)
 - [Part 4: Existing solutions](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Literature-Research)
