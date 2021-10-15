@@ -165,3 +165,29 @@ c. Since there is no actual incoming request for rescue action in the prototype 
 - Enforce ground rules.
 - Briefly interviewing every evaluator.
 
+## The Cognitive Walkthrough Evaluation Template
+### [The Cognitive Walkthrough Template (PDF)](https://drive.google.com/file/d/1DPWOb7S3IWnI0PsT9p88PzmKrl-fSUBE/view?usp=sharing)
+### [The Cognitive Walkthrough Template (Word)](https://docs.google.com/document/d/1v2Lp2g3XfDsABPLn1MB6qUYWVSibaeaW/edit?usp=sharing&ouid=108613416686403534469&rtpof=true&sd=true)
+![Template_Thumbnail](https://i.ibb.co/PCWzQwn/CW-Thumbnail-Template.jpg)
+
+
+## Evaluation Results
+
+### Participant 1
+
+### Participant 2
+
+### Participant 3
+
+### Participant 4
+
+### Participant 5
+
+### Participant 6
+
+## Evaluation Results Analysis
+### After analysing the result of the cognitive walkthrough evaluation, some problems have been identified:
+
+- 
+- 
+- 
