@@ -43,3 +43,14 @@ In this evaluation, we need to take two aspects of evaluation. First, we will us
 <a href="https://sm.ms/image/9HoQqWC3OXLvUnm" target="_blank"><img src="https://i.loli.net/2021/10/15/9HoQqWC3OXLvUnm.png" ></a>
 <a href="https://sm.ms/image/XRm5dtFDOYChJqf" target="_blank"><img src="https://i.loli.net/2021/10/15/XRm5dtFDOYChJqf.png" ></a>
 ## Analysis
+
+### Most participants highly rated the prototype but they also raise some problems that they found during the evaluation.
+### Here is the main problem collected from the evaluation.
+* The tutorial page is lack details.
+- The colour is broad and not distinct enough.
+- The user can't delete the account.
+- Should be a demonstration of the login error message.
+- No FAQ page.
+- Should display the loading process
+- The user may get confused in the rescue session, the session's flow path should be simpler.
+- Should be a pop-up warning when the user leaves the profile setting page without clicking the save.
