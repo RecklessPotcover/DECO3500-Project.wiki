@@ -25,6 +25,43 @@ In this evaluation, we need to take two aspects of evaluation. First, we will us
 ## [Participants 6](https://docs.google.com/spreadsheets/d/1mrUkLq1giMW5AaiLGUuwdQMIDjCR_Csu/edit#gid=1021712047)
 <a href="https://sm.ms/image/GjIC6PiKAuo4XFr" target="_blank"><img src="https://i.loli.net/2021/10/15/GjIC6PiKAuo4XFr.png" ></a>
 ## Analysis
+### Time on Task Evaluation - Analysis
+
+### Participant 1
+- This participant spends the time pretty even, but a little bit more on the "Verifying Location page"
+- This participant looks through some pages for no more than 1 minute, such as the "Sign in the page", "Register page", "History Event page", "History Filter page", "Profile page", "Edit Profile page", "Call for Help page", "Unexpected Situation page" and the "Thanks page".
+- The participant spends less than 2 minutes on the " Verifying Location page" and the "One-time Password page".
+
+### Participant 2
+- This participant spends no more than 1 minute on the "Sign-in page", "Register page", "One-time Password page", "History Filter page" and the "Event Detail page".
+- The participant spends less than 2 minutes on the "In-coming Request page", "Verifying Location page", "Navigation page" and the "History Event page".
+- The participant spends more than 2 minutes on the "Call for Help page".
+
+### Participant 3
+- This participant spends no more than 1 minute on "Sign in page", "Register page", "Home Tutorial page", "In-coming Request page", "Verifying Location page", "One-time Password page", "Unexpected Situation page", "History Event page", "Thanks page", "History Filter page", "Event Detail page" and the "Edit Profile page".
+- The participant spends less than 2 minutes on the "Call for Help page", "Profile page"
+- The participant spends more than 2 minutes on the "Navigation page".
+
+### Participant 4
+- This participant also went through the evaluation process very quick.
+- This participant spends no more than 1 minute on the "Home Tutorial page", "Verifying Location page", "One-time Password page",  "Unexpected Situation page", "History Event page", "Thanks page", "History Filter page", "Event Detail page" and the "Edit Profile page".
+- The participant spends less than 2 minutes on the "In-coming Request page", "Navigation page", "Call for Help page" and the "Profile page".
+
+### Participant 5
+- This participant spends no more than 1 minute on almost every page, except the "Call for Help page" and the "Edit Profile page".
+- The participant spends less than 2 minutes on the "Call for Help page".
+
+### Participant 6
+- This participant spends no more than 1 minute on "Sign in page", "Register page", "Home Tutorial page", "Image & Video page", "One-time Password page", "Unexpected Situation page", "History Event page", "Event Detail page", "Thanks page" and the "Profile page".
+- The participant spends less than 2 minutes on the "In-coming Request page", "Verifying Location page" and the"History Filter page".
+- The participant spends more than 2 minutes on the "Navigation page" and the "Edit Profile page".
+
+### Conclusion:
+- According to the analysis of the evaluation result, we found that most participants went smooth on every page as they correctly explored every page in a short time.
+- Most participants spend no more than 1 minute on most pages, except "In-coming Request page", "Call for Help page", "Navigation page" which cost the participant approximately 2 minutes or more to learn and get familiar with.
+- However, they did stay somehow longer on the "In-coming Request page", "Navigation page" and the "Call for Help page" which means these sorts of pages may be a little bit complicated for new users.
+- We will revise the design and make improvements to the final prototype.
+
 ## Part B: Think aloud Evaluation
 ### [Think aloud Evaluation Template](https://docs.google.com/document/d/1hDLM3D6D7MQdiH3ndbgcZ0WaUgalbDf5/edit)
 <a href="https://sm.ms/image/C7dTvUDIMH6QuAL" target="_blank"><img src="https://i.loli.net/2021/10/15/C7dTvUDIMH6QuAL.png" ></a>
