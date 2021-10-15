@@ -149,18 +149,18 @@ b. To watch a tutorial video and view a graphic contextual.
 
 c. To respond to an incoming rescue request and using the embedded navigation system to enroute to the destination, including making a call for either the family member or the medical staff.
 
-### 3. Expected action sequences
+### 3. Expected Action Sequences
 a. For this scenario, the evaluator should click the avatar on the home screen to log out of the system. Then, click the register button to enter the account registration page. The virtual user, the evaluator, should at least fill the blanks for username and password. After that, click the finish button, and the system will direct the evaluator back to the logging page, where the evaluator can log into the account that was just created. Finally, click the “Sign In” button to log into the account and see the home screen.
 
 b. To watch a pair of tutorial resources, the evaluator should click the tutorial icon shown on the home screen. Then, a video tutorial and a graphic tutorial will be displayed on the pop-up screen. Click the video icon to watch the video, then click the graphic icon to read the image tutorial, probably provided with some contextual paragraphs. Finally, go back to the home screen.
 
 c. Since there is no actual incoming request for rescue action in the prototype phase, the evaluator should click the number displayed on the right top of the home screen that shows the number of patients this volunteer has helped. Once clicked the number, a simulated rescue request will happen, and the evaluator can accept by tapping the accept button while clicking the deny button will go back to the home screen. After accepting the request, the system will verify the volunteer’s location, and of course, the process is simulated. Next, the evaluator can click the telephone icon to call either the medical staff or the family member of that patient. Once done the phone call, the evaluator should click the hang-up icon, and the “unexpected situation” page will be automatically shown. If no unexpected situation is faced, the evaluator can click the go back button to see the one-time password to access the patient’s accommodation. If something goes wrong, the evaluator can click the telephone icon to call the medical staff or the family member again. If everything goes well, the evaluator can click the “back to navigation” button to enter the navigation page and find the fastest route to the patient’s house. The navigation will offer the most suitable route for both walking and bike riding. Again, the evaluator can make a phone call to the medical staff or the patient’s family member by clicking the telephone icon on this page. Finally, the evaluator can click the “I have arrived” button to finish the navigation, and the system will thank the user for the kindness.
-### 4. The goal of the walkthrough
+### 4. The Goal of the Walkthrough
 - The evaluator should finish all tasks without the designer’s additional explanation.
 - The evaluator will finish a completed simulated rescue.
 - Creating a new account and log into that account, watching video and image tutorial materials, accepting an incoming rescue request are the tasks that will be done.
 - Changing profile information, checking history data will not be done as these features have not been detailed yet.
-### 5. To perform the walkthrough process
+### 5. Perform the Walkthrough Process
 - Record data, such as time consumption in each step.
 - Enforce ground rules.
 - Briefly interviewing every evaluator.
