@@ -194,6 +194,16 @@ c. Since there is no actual incoming request for rescue action in the prototype 
 ## Evaluation Results Analysis
 ### After analysing the result of the cognitive walkthrough evaluation, some problems have been identified:
 
-- 
-- 
-- 
+- More than one participant mentioned that the username setting is lack constraint. There should be a pop-up warning if the provided username is not allowed.
+- Some participants suggest adding an entrance for the tutorial contents during the rescue session.
+- Many participants argue that the rescue session, which offers a contact portal to medical staff and the family member of the patient, should not end just after the user arrived at the site.
+- Some participants suggest adding traffic details on the navigation page for users who use other types of vehicles.
+
+### In terms of the time consumption:
+- All six participants perfectly finish the evaluation without requesting additional explanation during the tasks. But they did ask some questions and give suggestions after the evaluation.
+- The time of each task that every participant consumed is not too much different, as every participant spent 2-4 minutes for Task A, 5-7 minutes for Task B and 10-11 minutes for Task C.
+- After analysing the time consumption, we found that the time consumption is approximately linearly proportional to the level of complication of each task.
+- No participant spent an unexpected shorter or longer time to finish each task, which means the difficulties for users to learn and get familiar with the application is fair and even.
+
+### Conclusion
+- The Cognitive Walkthrough is perfectly done thanks to six participants' valuable suggestions. The time consumption will be assessed and considered whether suitable for a real emergency situation. The problems they raised will be fixed and suggestions will be used to refine the application on the high fidelity prototype.
