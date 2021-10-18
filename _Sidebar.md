@@ -28,12 +28,14 @@
 [Low Fidelity Prototype](Low-Fidelity-Prototype)
 - [Low Fidelity Prototype](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Low-Fidelity-Prototype#Low-Fidelity-Prototype)
 - [Low Fidelity Prototype Evaluation](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Low-Fidelity-Prototype#Low-Fidelity-Prototype-Evaluation)
+- [Low Fidelity Prototype Protocol](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Low-Fidelity-Prototype#low-fidelity-evaluation-protocol)
 - [Analysis](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Low-Fidelity-Prototype#Analysis)
 - [Problems that found from the evaluation](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Low-Fidelity-Prototype#Problems-that-found-from-the-evaluation)
 
 [Medium Fidelity Prototype](Medium-Fidelity-Prototype)
 - [Medium Fidelity Prototype](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Medium-Fidelity-Prototype#Medium-Fidelity-Prototype)
 - [Medium Fidelity Prototype Evaluation](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Medium-Fidelity-Prototype#Medium-Fidelity-Prototype-Evaluation)
+- [Medium Fidelity Prototype Evaluation Protocol](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Medium-Fidelity-Prototype#medium-prototype-evaluation-protocol)
 - [Analysis](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Medium-Fidelity-Prototype#Analysis)
 - [Problems that found from the evaluation](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Medium-Fidelity-Prototype#Problems-that-found-from-the-evaluation)
 
