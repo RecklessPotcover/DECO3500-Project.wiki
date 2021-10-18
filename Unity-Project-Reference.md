@@ -1,4 +1,3 @@
-# Reference
 This page includes all the resources that inspired the Unity development
 
 ## Unity Assets
