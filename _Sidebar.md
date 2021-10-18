@@ -41,6 +41,5 @@
 
 [High Fidelity Prototype](High-Fidelity-Prototype)
 
-[Reference]
-- [Unity Project Reference](Unity Project Reference)
-
+Reference
+- [Unity Project Reference](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Unity-Project-Reference)
