@@ -7,9 +7,11 @@
 <a href="https://sm.ms/image/u2Hn5VFbxheQsrd" target="_blank"><img src="https://i.loli.net/2021/10/15/u2Hn5VFbxheQsrd.png" ></a>
 <a href="https://sm.ms/image/PDKmjcq56hIsZwL" target="_blank"><img src="https://i.loli.net/2021/10/15/PDKmjcq56hIsZwL.png" ></a>
 <a href="https://sm.ms/image/izgFSNYqIHp3KR4" target="_blank"><img src="https://i.loli.net/2021/10/15/izgFSNYqIHp3KR4.png" ></a>
+
 # Medium Fidelity Prototype Evaluation
 In this evaluation, we need to take two aspects of evaluation. First, we will use Time on Task and Think Aloud to evaluate, so that we can intuitively obtain the user’s feelings and ideas at each stage of the application process. Secondly, we will use an analytic evaluation method called the Cognitive Walkthrough evaluation to allow developers/designers to act as users to analyse all aspects of the application so that we can get clear and intuitive information. These two aspects of evaluation provide us with a lot of data support for the final prototype.
-
+### [Medium Prototype Evaluation Protocol](https://drive.google.com/file/d/1uVsPEUrKKC6-d2RRxnug8Xomn3qoxWvb/view?usp=sharing)
+![Protocol](https://i.ibb.co/HgrFMZM/Porto-Medium.jpg)
 
 # Part A: Time on Task Evaluation
 ### [Time on Task Evaluation Template](https://docs.google.com/spreadsheets/d/1Rl1xeAXzFpkyVNIJIiM6LrSLXp6LiW_K/edit#gid=1749875841)
