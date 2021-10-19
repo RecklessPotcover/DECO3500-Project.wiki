@@ -1,6 +1,6 @@
 # High Fidelity Prototype
 
-## I have hosted a WebGL build of our prototype on GitHub page, you can check it [here](https://recklesspotcover.github.io/DECO3500-Project/)
+### A WebGL based of our prototype on the GitHub page, you can check it [here](https://recklesspotcover.github.io/DECO3500-Project/)
 
 ***Google Chrome and Firefox are recommended for the best experience***
 
