@@ -45,4 +45,4 @@
 - [High Fidelity Prototype Thumbnails](https://github.com/RecklessPotcover/DECO3500-Project/wiki/High-Fidelity-Prototype#thumbnails)
 
 Reference
-- [Unity Project Reference](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Unity-Project-Reference)
+- [Unity Project Reference](Unity-Project-Reference)
