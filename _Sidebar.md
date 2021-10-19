@@ -41,5 +41,8 @@
 
 [High Fidelity Prototype](High-Fidelity-Prototype)
 
+- [High Fidelity Prototype](https://github.com/RecklessPotcover/DECO3500-Project/wiki/High-Fidelity-Prototype#i-have-hosted-a-webgl-build-of-our-prototype-on-github-page-you-can-check-it-here)
+- [High Fidelity Prototype Thumbnails](https://github.com/RecklessPotcover/DECO3500-Project/wiki/High-Fidelity-Prototype#thumbnails)
+
 Reference
 - [Unity Project Reference](https://github.com/RecklessPotcover/DECO3500-Project/wiki/Unity-Project-Reference)
