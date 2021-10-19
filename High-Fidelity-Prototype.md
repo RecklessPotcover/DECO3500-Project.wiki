@@ -1,4 +1,4 @@
-# High Fidelity Prototype
+##  High Fidelity Prototype
 
 ### A WebGL based of our prototype on the GitHub page, you can check it [here](https://recklesspotcover.github.io/DECO3500-Project/)
 
