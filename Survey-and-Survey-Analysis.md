@@ -1,5 +1,7 @@
 # Survey for potential volunteers
-## [To see full details and analysis](https://docs.google.com/document/d/1_Nz1Y7dXp2Q23QTXJc7tOY6lBqT9GGnA/edit)
+Summary: This page shows all survey results and survey analysis documents that are set to gain opinions from potential volunteers, elders and elderly's family members for the motivation of being a volunteer, whether the elderly and the family member will accept help from external volunteers. All survey results come with original questions, options and percentages of answers for the corresponding participant.
+
+### [To see full details and analysis](https://docs.google.com/document/d/1_Nz1Y7dXp2Q23QTXJc7tOY6lBqT9GGnA/edit)
 
 ### Q1: Have you ever been a volunteer?
 A: Yes, and I'm currently being a volunteer;
@@ -26,7 +28,7 @@ F: No, I wish to help others, but I'm not able to do so;
 G: Please tell
 
 
-> Brief Analysis: Most participants, who occupy 90.9% of the share, feel good when being needed by others and realise that helping people can improve their social skills and practising altruism. Only a few participants, who only occupy 9.9% of the share, disagree with being a volunteer due to some reasons.
+> Brief Analysis: Most participants, who occupy 90.9% of the share, feel good when being needed by others and realise that helping people can improve their social skills and practise altruism. Only a few participants, who only occupy 9.9% of the share, disagree with being a volunteer due to some reasons.
 
 ### Q3: Do you always maintain a good relationship with your neighbourhood?
 
@@ -82,7 +84,7 @@ F: I have chosen a negative answer to the previous question;
 
 G: Tell me more:
 
-> Brief Analysis: Most participants choose to help older people because they enjoying helping others, and some of them have similar older people at home so they know the difficulty. Other answers are pretty even as many participants have a different reason for helping or not helping older people. 
+> Brief Analysis: Most participants choose to help older people because they enjoy helping others, and some of them have similar older people at home so they know the difficulty. Other answers are pretty even as many participants have a different reason for helping or not helping older people. 
 In detail, 36.4% of the participants simply enjoy helping people, 27.3% of them have a similar family member who is old and living alone, 15.2% of them want to acquire more experience in social working, 15.2% of them wish to make friends while doing volunteering jobs, 15.2% of them used to be helped by others and want to share this kind of love, 21.2% of them choose a negative answer on the previous question and finally 2 participants give their own explanations. Those two who want to tell more said: "How can I know an elder is called down at home? Am I a thief?" and "I wish there would be someone to help me when my family members are suffering the same thing".
 
 ### Q7: Are you good at communicating with elderly people?
@@ -119,7 +121,7 @@ C: No, but they should be allowed to request more volunteers for assistance;
 
 D: No, a job has to be finished once started
 
-> Brief Analysis: 57.6% of the participants agreed to give volunteers the freedom to repent after they started medical assistance. In contrast, 42.5% of the participants claim that assistance tasks cannot be stopped once begun, but more helpers should be dispatched if requested.
+> Brief Analysis: 57.6% of the participants agreed to give volunteers the freedom to repent after they started medical assistance. In contrast, 42.5% of the participants claim that assistance tasks cannot be stopped once begin, but more helpers should be dispatched if requested.
 
 ### Q10: If you feel unrespected in a case, no matter whether you did anything wrong, will you keep doing this work?
 
@@ -136,8 +138,8 @@ E: Please tell:
 > Brief Analysis: More than one-third of the participants, who occupy 39.4% of the share, will reconsider the meaning of being a volunteer if they are unrespected by others. However, 60.7% of the participants will keep doing volunteer jobs even if they feel unrespected.
 
 
-# Survey for elderly and their family members
-## [To see full details and analysis](https://docs.google.com/document/d/1UE_Czjpyq1THFojpLDAC8kb8DggUz5Op/edit)
+### Survey for elderly and their family members
+### [To see full details and analysis](https://docs.google.com/document/d/1UE_Czjpyq1THFojpLDAC8kb8DggUz5Op/edit)
 
 ### Q1: Are you aged above 60?
 A: Yes; 
@@ -183,7 +185,7 @@ C: Rare;
 D: No, or unsure
 
 
-> Brief Analysis: When the same question was asked to older people’s family members, 42.3% of participants said their seniors often talk to their neighbours, and the choice was followed by “Sometimes” with 34.6% of the share. However, responses claimed their seniors rarely or never talked to their neighbours are the minority, collectively occupy 23.1% of the share.
+> Brief Analysis: When the same question was asked to older people’s family members, 42.3% of participants said their seniors often talk to their neighbours, and the choice was followed by “Sometimes” with 34.6% of the share. However, responses claimed their seniors rarely or never talked to their neighbours are the minority, collectively occupying 23.1% of the share.
 
 ### Q4a: Do you frequently talk to your close friends? In other words, is there someone who can call once an accident occurs?
 A: Yes, and they can arrive to help;
@@ -244,7 +246,7 @@ D: No, I will only receive help from trusted people;
 
 E: It depends on how severe the situation would be
 
-> Brief Analysis: The answer is pretty even except for option E as four parts of participants occupy 25% of the share respectively, with half of the participants agree to receive help from neighbours and volunteers while another half don’t trust them.
+> Brief Analysis: The answer is pretty even except for option E as four parts of participants occupy 25% of the share respectively, with half of the participants agreeing to receive help from neighbours and volunteers while another half don’t trust them.
 
 ### Q7b: If no family member can arrive very soon, will neighbours and volunteers be welcomed to help?
 A: Yes, always welcomed; 
@@ -288,7 +290,7 @@ D: Please tell
 ### Q10: Suppose your seniors are unwilling to receive external help while no family member is able to arrive at the place on time once an accident has happened. Will you attempt to persuade him/her? (This question only makes sense for seniors’ family members)
 A: Yes, I will patiently talk to them; B: Yes, they always trust me; C: Yes, I will try but I can’t make sure it will work; D: No, I'm not confident to do that at all
 
-> Brief Analysis: According to the result, every participant is confident in persuading their older family members to receive help from external volunteers, with no participant feels unconfident in doing that. In detail, 57.5% of the participants will try to talk to seniors patiently, and some others have a good relationship within the family who occupy 15.4% of the share. More than a quarter, or 26.9% of the participants, are happy to persuade their older family members, but they can’t ensure the senior will follow.
+> Brief Analysis: According to the result, every participant is confident in persuading their older family members to receive help from external volunteers, with no participant feeling unconfident in doing that. In detail, 57.5% of the participants will try to talk to seniors patiently, and some others have a good relationship within the family who occupy 15.4% of the share. More than a quarter, or 26.9% of the participants, are happy to persuade their older family members, but they can’t ensure the senior will follow.
 
 ### Q11a: What degree of help are you willing to receive?
 A: Only call for the emergency service and lead emergency units to the house;
@@ -299,7 +301,7 @@ C: (Additional from A and B) Offering necessary medical treatment;
 
 D: Should keep onside until at least one family member has arrived even when the emergency unit has picked me up
 
-> Brief Analysis: 50% of the participants, who are over 60, require the helper to keep onside all the way to the hospital until a family member has arrived. The other half of the participants require the helper to keep talking to them or taking some medical treatment when necessary but don’t need to visit the hospital with them. No participant agrees that the helper can do nothing more than just calling the emergency service.
+> Brief Analysis: 50% of the participants, who are over 60, require the helper to keep onside all the way to the hospital until a family member has arrived. The other half of the participants require the helper to keep talking to them or taking some medical treatment when necessary but don’t need to visit the hospital with them. No participant agrees that the helper can do nothing more than just call the emergency service.
 
 
 ### Q11b: What degree of help do elderly people in your family are willing to receive?
@@ -313,6 +315,6 @@ D: Should keep onside until at least one family member has arrived even when the
 
 > Brief Analysis: A total share of 80.8% of the participants expect the external helper to call emergency service, keep talking to the seniors and take some medical treatment. Only 19.2% of participants require the helper to visit the hospital with the patient or allow them to leave once the emergency service has been called.
 
-## Analysis and Conclusion:
+### Analysis and Conclusion:
 - This survey was designed and distributed to older people or possibly have one or more senior family members at home. Most responses come from family members of older people, and they live with older family members. 
-- After analysing those results, we realise that many elderly people occasionally talk to neighbours, and most of them have friends to call if something goes wrong. Seniors prefer getting help from people they know, while their relatives welcome anyone to help those seniors. Similarly, relatives of older people tend to trust volunteers and neighbours can ideally help their seniors, while older participants hold a negative attitude in trusting those external helpers. Both the senior group and the family member group agree that calling help from relatives is the priority, followed by friends and neighbours. At the same time, professional teams and volunteers are less priority to call. The family member of older people concerns about the risks of illegal behaviours that may be done by those external helpers, while older people don’t mind that and agree to take responsibility by the family. All participants are willing to persuade their older family members to receive help from volunteers if necessary. However, most responses claim that the external helper is expected to call emergency services, talk to older people and provide proper medical treatment when offering help. In addition, the external helper will be allowed to leave when at least one family member of the older people has arrived.
+- After analysing those results, we realise that many elderly people occasionally talk to neighbours, and most of them have friends to call if something goes wrong. Seniors prefer getting help from people they know, while their relatives welcome anyone to help those seniors. Similarly, relatives of older people tend to trust volunteers and neighbours can ideally help their seniors, while older participants hold a negative attitude in trusting those external helpers. Both the senior group and the family member group agree that calling help from relatives is the priority, followed by friends and neighbours. At the same time, professional teams and volunteers are less priority to call. The family member of older people concerned about the risks of illegal behaviours that may be done by those external helpers, while older people don’t mind that and agree to take responsibility by the family. All participants are willing to persuade their older family members to receive help from volunteers if necessary. However, most responses claim that the external helper is expected to call emergency services, talk to older people and provide proper medical treatment when offering help. In addition, the external helper will be allowed to leave when at least one family member of the older people has arrived.
