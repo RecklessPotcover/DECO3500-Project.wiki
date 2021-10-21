@@ -1,4 +1,4 @@
-This page contains our solution to demonstrate the prototype of our design. In addition, the research conclusion is also provided in the second part of those paragraphs which includes our direction of the research and design work.
+Summary: This page contains our solution to demonstrate the prototype of our design. In addition, the research conclusion is also provided in the second part of those paragraphs which includes our direction of the research and design work.
 
 ## Prototype Form & Technology Stack
 We plan to use Figma and Unity to make the prototype of our design.
