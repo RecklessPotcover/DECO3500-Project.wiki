@@ -1,4 +1,5 @@
-Summary: This page shows our low fidelity model and describes our low fidelity evaluation process. The evaluation process includes templates for the heuristic evaluation methods, the test results and the conclusions obtained by the evaluation process.
+### Summary:
+This page shows our low fidelity model and describes our low fidelity evaluation process. The evaluation process includes templates for the heuristic evaluation methods, the test results and the conclusions obtained by the evaluation process.
 
 ## Low Fidelity Prototype
 #### [The Low Fidelity Prototype is shown on the Miro](https://miro.com/app/board/o9J_lyIRtbA=/)
