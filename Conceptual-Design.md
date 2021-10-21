@@ -1,4 +1,5 @@
-# Conceptual Design
+Summary: This page contains our conceptual design details.
+## Conceptual Design
 
 Based on the domain we selected, we started to discuss and find out which problem may have potential design opportunities. After we did some research and discussion, we’ve decided to focus on the solution of “the detection of the falling elderly”. Thus, we started to build up this solution and then developed the conceptual design for our prototype.
 
