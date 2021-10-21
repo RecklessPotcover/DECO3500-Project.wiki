@@ -1,4 +1,5 @@
-Summary: This page shows our medium fidelity model and describes our medium fidelity evaluation process. The evaluation process includes templates for the three evaluation methods, the test results and the conclusions obtained by the evaluation process.
+### Summary: 
+This page shows our medium-fidelity model and describes our medium-fidelity evaluation process. The evaluation process includes templates for the three evaluation methods, the test results and the conclusions obtained by the evaluation process.
 
 ## Medium Fidelity Prototype
 [The Medium Fidelity Prototype is shown on the Adobe XD](https://xd.adobe.com/view/74683cf3-900d-403a-bb6e-dc8d44661ac0-213b/screen/a5f29b58-acd5-44a9-a930-311c90d48147?fullscreen&hints=off)
