@@ -1,4 +1,4 @@
-This page includes all the resources that inspired the Unity development
+Summary: This page includes all the resources that inspired the Unity development
 
 ## Unity Assets
 
