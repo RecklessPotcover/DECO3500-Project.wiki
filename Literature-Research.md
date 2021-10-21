@@ -1,4 +1,4 @@
-**### Summary: **
+**Summary: **
 This page shows all the articles we found for literature research which was set to gain background knowledge to build up our design concept.
 
 ## Part 1: Domain Research
