@@ -1,4 +1,5 @@
-Summary: This page shows the high-fidelity prototype we designed.
+### Summary: 
+This page shows the high-fidelity prototype we designed.
 ##  High Fidelity Prototype
 
 ### A WebGL based of our prototype on the GitHub page, you can check it [here](https://recklesspotcover.github.io/DECO3500-Project/)
@@ -6,6 +7,8 @@ Summary: This page shows the high-fidelity prototype we designed.
 ***Google Chrome and Firefox are recommended for the best experience***
 
 ## Thumbnails
+![HF0](https://i.ibb.co/pfHmccB/Hi-Fi-6.jpg)
+
 ![HF1](https://i.ibb.co/r2YLQgB/Hi-Fi-1.jpg)
 
 ![HF2](https://i.ibb.co/G5bBCNh/Hi-Fi-2.jpg)
