@@ -1,6 +1,8 @@
-# Interview and Results for potential volunteers
-## Interview 1 (for potential volunteers)
-## [Detailed analysis with full transcripts](https://docs.google.com/document/d/1e9qKk8B8fmXDF_vtGJx0e3iFFQS-L6_b/edit)
+Summary: This page shows all the interview questions, interview transcripts and analysis documents for the corresponding participant's answer.
+
+## Interview and Results for potential volunteers
+### Interview 1 (for potential volunteers)
+### [Detailed analysis with full transcripts](https://docs.google.com/document/d/1e9qKk8B8fmXDF_vtGJx0e3iFFQS-L6_b/edit)
 ### Q1. Have you been following the news related to elderly assistance?
 A: Sometimes.
 
@@ -22,7 +24,7 @@ A: First of all, I have elderly people in my family, so learning these skills ca
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: Definitely not, the help provided by volunteers is immeasurable, and helping others should be a pure thing without any profit factor.
 
-## Interview 2 (for potential volunteers)
+### Interview 2 (for potential volunteers)
 
 ### Q1. Have you been following the news related to elderly assistance?
 A: Not much attention.
@@ -45,7 +47,7 @@ A: I think seeing a smile from the recipient and getting a thank you from them a
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: It can be part of our social service rewards, not only in terms of personal upliftment but also in terms of material advancement.
 
-## Interview 3 (for potential volunteers)
+### Interview 3 (for potential volunteers)
 
 ### Q1. Have you been following the news related to elderly assistance?
 A: No attention.
@@ -68,7 +70,7 @@ A: Public welfare is a meaningful thing, and public welfare is also a kind of cu
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: I would suggest that they donate the money to our charity, for the continuation of the charity.
 
-## Interview 4 (for potential volunteers)
+### Interview 4 (for potential volunteers)
 ### Q1. Have you been following the news related to elderly assistance?
 A: I usually don't watch the news.
 
@@ -90,7 +92,7 @@ A: I think it will give me a good reputation. Also, I believe that if you help o
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: I don't think I will, because I willingly rescued them, and if it is linked to profit will make things spoiled.
 
-## Interview 5 (for potential volunteers)
+### Interview 5 (for potential volunteers)
 
 ### Q1. Have you been following the news related to elderly assistance?
 A: Yes, I often watch related news with my grandparents.
@@ -113,7 +115,7 @@ A: I think the biggest gain should be the knowledge of rescue, which will give m
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: I think I would accept non-beneficial rewards, like hugs etc.
 
-## Interview 6 (for potential volunteers)
+### Interview 6 (for potential volunteers)
 
 ### Q1. Have you been following the news related to elderly assistance?
 A: Not following.
@@ -136,7 +138,7 @@ A: I think it will let me value my life more because life is short and precious.
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: I don't think I will, because if I join the organization, then it's my job to give rescue work to them, and I don't think I need any reward.
 
-## Interview 7 (for potential volunteers)
+### Interview 7 (for potential volunteers)
 
 ### Q1. Have you been following the news related to elderly assistance?
 A: Yes I follow similar news often.
@@ -159,15 +161,15 @@ A: Because I'm passionate about doing this kind of thing, joining the organizati
 ### Q7. Will you accept the reward from the elderly or their relatives after the rescue? Why?
 A: I'll accept if it's a compliment, I'll accept if it's money or valuables. Because the essence of what we do is to make the elderly feel the warmth of society, not to profit from it.
 
-## Analysis and Conclusion (for potential volunteers)
-- This interview was set to getting feedback from potential volunteers to gain some key opinions for the further setting of the prototype. 
+### Analysis and Conclusion (for potential volunteers)
+- This interview was set to get feedback from potential volunteers to gain some key opinions for the further setting of the prototype. 
 
 - According to the results and the analysis, most participants don't follow the news topic of aged care, but they are still happy to volunteer to help older people. Calling attention to aged assistance is urgent. However, since helping more senior people in an emergency is a complicated and possibly risky job as older people are sometimes more vulnerable, enough training should be offered prior to the volunteering job. When asked what skills should be taught and trained to those future volunteers, observation, calm, and basic medical knowledge are necessary because the first aid volunteer often has to deal with unexpected situations alone. Participants believe they will learn to rescue people, build up personal reputations, practice altruism, and make new friends by joining the volunteer group. None of the participants will receive monetary rewards for volunteering to help older people since they volunteer for public services instead of making money. However, non-monetary prizes and public donations would be welcomed.
 
 
-# Interview and Results for elderly
-## [Details of analysis with full transcripts](https://docs.google.com/document/d/14DZxDKEi41YZEimFdSUOR1YA2ezSoVOK/edit)
-## Interview 1 (for elderly)
+## Interview and Results for elderly
+### [Details of analysis with full transcripts](https://docs.google.com/document/d/14DZxDKEi41YZEimFdSUOR1YA2ezSoVOK/edit)
+### Interview 1 (for elderly)
 ### Q1. Which of the following things do your parents usually do? Do they have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
@@ -207,7 +209,7 @@ A: A. Because I trust my relatives more in the options here. I think they would 
 ### Q11. Suppose your parents are in a critical situation, friends and relatives can not reach in time to help them, will you choose to seek the help of nearby strangers or neighbours? Why?
 A: I think I will because, in an emergency situation, time is of the essence. It is enough that whoever can reach out to my parents in this situation. However, I trust my neighbours more than strangers, I don't see them often but I've met them, strangers are hard to identify.
 
-## Interview 2 (for elderly)
+### Interview 2 (for elderly)
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
@@ -248,7 +250,7 @@ A: I will seek the help of my neighbours for the simple reason that we all know 
  
  
  
-## Interview 3 (for elderly)
+### Interview 3 (for elderly)
 ### Q1. Which of the following things do your parents usually do? Do they have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
@@ -287,7 +289,7 @@ A: A. Because I think when people are in danger, they will always put their hope
 ### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
 A: I would choose a neighbour because it is difficult for me to distinguish the intentions of strangers coming to my house in that situation. I would be afraid that someone with intentions would come to my house and not only not give me help, but also take away my family's property.
 
-## Interview 4 (for elderly)
+### Interview 4 (for elderly)
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
@@ -327,7 +329,7 @@ A: I would pick B, the neighbour. Because my neighbours are people who I know, a
 A: Yes, I would accept help from nearby people since I would realise that this is probably the only chance that I can keep alive. A close friend or family member may not know more about medical aid than those helpful people. So, I would choose to seek help from them.
 
 
-## Interview 5 (for elderly)
+### Interview 5 (for elderly)
 ### Q1. Which of the following things do your parents usually do? Do they have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
@@ -367,7 +369,7 @@ A: I will seek help from my friends, and the reason is quite simple, I know them
 A: Yes, I will. There is no big reason needed to explain that, as you have mentioned that my friends and relatives are not able to arrive very soon, so I have to seek help from nearby people.
 
 
-## Interview 6 (for elderly)
+### Interview 6 (for elderly)
 
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
@@ -408,7 +410,7 @@ A: I will probably choose to seek help from my relatives. They’re pretty handy
 A: I hope I will. It really depends on how critical the situation would be. If my life is endangered, I would probably say yes.
 
 
-## Interview 7 (for elderly)
+### Interview 7 (for elderly)
 ### Q1. Which of the following things do you usually do? Do you have any other hobbies?
 a. Drink tea b. Play chess c. Tidy up the yard d. Clean the house e. Play with pets
 f. Listen to the radio/watch TV g. Doing sports h. Other
@@ -448,7 +450,7 @@ A: I don’t really mind, but I would pick relatives if I have to choose one.
 ### Q11. Suppose you are in a critical situation, friends and relatives can not reach you in time to help you, will you choose to seek the help of nearby strangers or neighbours? Why?
 A: Yes, definitely I would receive help from nearby people. I always help others because I know I will need help someday.
 
-## Analysis and Conclusion (for elderly)
+### Analysis and Conclusion (for elderly)
 - According to the entire interview program, a lot of opinions and ideas have been found and collected. Older people tend to live without too many interactions with people. Only a few seniors know how to use electronic devices, not to mention their habits, as they may not be interested in doing so.
 
 - Only a few elderly people have realised the convenience of using electronic devices and having a family member who would be willing to teach them how to use them is better. If an older person is going to live alone, cooking and exercising skills should be acquired. Commonly, they may have to deal with loneliness. Most people are not interested in aged care news so there should be more promotions and explanations. Installing alarming systems for elderly people in case of an accident is a helpful solution but building up more emergency response teams is always important. Using facilities to monitor older people is quite controversial. Many participants agree to install it only when the disturbing can be minimised, while people holding contrasting opinions think a monitor can lead to privacy leaking concerns. Relatives are the most popular choice when asked who will be called first when something goes wrong, then friends and neighbours. A strange helper will be accepted only in an emergency situation with no relative or friend who can arrive in time.
