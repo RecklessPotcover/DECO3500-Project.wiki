@@ -15,4 +15,4 @@
 [Week 12 Oral Pitch](https://docs.google.com/presentation/d/1yhbc7Ji26NAe_J8WWuHeWan3naXo7KZR/edit#slide=id.p1)
 
 ## Storyboard
-[Storyboard](https://drive.google.com/file/d/1MFYQaKrDvCn1ztb9xfm_sF7bXVVvKinK/view?usp=sharing)
+[Storyboard](https://i.ibb.co/3kDzLTp/storyboard.jpg)
